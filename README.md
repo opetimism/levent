@@ -1,4 +1,4 @@
-# mojopuzzles
+# levent
 Javascript ES6 runtime with WebGL rendering.
 
 ## Building
