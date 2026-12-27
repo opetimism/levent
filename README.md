@@ -1,4 +1,4 @@
-# serializer
+# cuda
 Javascript ES6 runtime with WebGL rendering.
 
 ## Building
